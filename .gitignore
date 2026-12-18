@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.angular/
+__pycache__/
+*.pyc
+.pytest_cache/
+test.db
+.env
+.venv-local/
+quant-local.db*
+run-log.txt
+run-local-log.txt
